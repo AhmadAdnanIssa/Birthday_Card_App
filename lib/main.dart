@@ -22,6 +22,3 @@ class BirthdayCard extends StatelessWidget {
     );
   }
 }
-
-
-Ahmad adnan issaMostafa Mohamad
